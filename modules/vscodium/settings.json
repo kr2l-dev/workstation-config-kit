@@ -1,0 +1,10 @@
+{
+    "workbench.colorTheme": "Visual Studio Dark",
+    "files.autoSave": "onFocusChange",
+    "workbench.tree.indent": 18,
+    "workbench.tree.renderIndentGuides": "always",
+    "explorer.compactFolders": true,
+    "workbench.colorCustomizations": {
+        "tree.indentGuidesStroke": "#4c8dff"
+    }
+}

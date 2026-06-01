@@ -1,0 +1,45 @@
+# локальные конфиги конкретных машин
+Include ~/.ssh/config.d/*.conf
+
+Match host github.com
+	# это довольно локальное решение может стоит перенести его в local
+	IdentityAgent ~/.bitwarden-ssh-agent.sock
+    PreferredAuthentications publickey
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+    ForwardAgent no
+    AddKeysToAgent no
+    ServerAliveInterval 10
+    ServerAliveCountMax 3
+
+
+Host srv-*
+    User root
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+    ControlMaster auto
+    ControlPath ~/.ssh/control-master-%C
+    ControlPersist 10m
+    ServerAliveInterval 5
+    ServerAliveCountMax 6
+
+# Host net-*
+#     Port 22
+#     ControlMaster auto
+#     ControlPath ~/.ssh/cm-%C
+#     ControlPersist 30mы
+#     ServerAliveInterval 10
+#     ServerAliveCountMax 3
+
+Host iot-*
+    ForwardAgent no
+    ServerAliveInterval 5
+    ServerAliveCountMax 4
+
+Host *
+    AddKeysToAgent yes
+    ForwardAgent no
+    HashKnownHosts no
+    ServerAliveInterval 15
+    ServerAliveCountMax 4
