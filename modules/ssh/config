@@ -12,11 +12,7 @@ Match host github.com
     ServerAliveInterval 10
     ServerAliveCountMax 3
 
-
 Host srv-*
-    User root
-    Port 22
-    IdentityFile ~/.ssh/id_ed25519
     IdentitiesOnly yes
     ControlMaster auto
     ControlPath ~/.ssh/control-master-%C
@@ -33,7 +29,6 @@ Host srv-*
 #     ServerAliveCountMax 3
 
 Host iot-*
-    ForwardAgent no
     ServerAliveInterval 5
     ServerAliveCountMax 4
 

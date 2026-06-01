@@ -18,3 +18,5 @@ claude-*.log
 .env
 .env.*
 *.local
+local/
+**/local/

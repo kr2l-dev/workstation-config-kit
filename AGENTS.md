@@ -32,7 +32,7 @@ No test framework is configured. Validate changes with dry runs and syntax check
 
 ```sh
 make -n install
-sh -n scripts/link-file.sh
+sh -n scripts/link-file.sh scripts/log-module.sh
 ```
 
 For new install targets, keep dry runs useful and avoid destructive ops.
