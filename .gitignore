@@ -1,1 +1,20 @@
 .DS_Store
+
+# VS Code / VSCodium
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+*.code-workspace
+
+# Codex / OpenAI agents
+.codex/
+codex-*.log
+
+# Claude Code
+.claude/
+claude-*.log
+
+# Local environment and secrets
+.env
+.env.*
+*.local
